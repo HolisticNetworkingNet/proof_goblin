@@ -39,7 +39,7 @@ REQUIRED_CLASSIFIERS = {
     "Development Status :: 3 - Alpha",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3 :: Only",
-    *(f"Programming Language :: Python :: 3.{minor}" for minor in range(11, 15)),
+    *(f"Programming Language :: Python :: 3.{minor}" for minor in range(13, 15)),
 }
 
 

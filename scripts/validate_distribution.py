@@ -39,7 +39,7 @@ REQUIRED_CLASSIFIERS = {
     "Development Status :: 3 - Alpha",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3 :: Only",
-    *(f"Programming Language :: Python :: 3.{minor}" for minor in range(11, 15)),
+    *(f"Programming Language :: Python :: 3.{minor}" for minor in range(13, 15)),
 }
 
 
@@ -78,7 +78,7 @@ def _validate_metadata(raw_metadata: bytes, artifact: Path) -> None:
         "Version": "0.1.0",
         "Author": "Thomas Belknap",
         "License-Expression": "MIT",
-        "Requires-Python": ">=3.11",
+        "Requires-Python": ">=3.13",
     }
     mismatches = {
         key: (metadata.get(key), value)

@@ -2,7 +2,7 @@
 
 Proof Goblin is an experimental, framework-agnostic Python package for reviewing
 textual artifacts through reusable perspectives called **Proof Lenses**. It
-supports Python 3.11 and later. A review combines an artifact with a named
+supports Python 3.13 and later. A review combines an artifact with a named
 review from a portable `.pgcfg` configuration bundle, asks a model to apply that
 review, validates the structured response, and returns evidence-backed
 **Observations**.

@@ -6,10 +6,10 @@ live review without requiring a source checkout.
 
 ## Prerequisites
 
-You need Python 3.11 or later and an isolated Python environment. An OpenAI API
+You need Python 3.13 or later and an isolated Python environment. An OpenAI API
 key and available API credits are required only for a live review.
 
-Proof Goblin requires Python 3.11 or later and is tested on CPython 3.11 through
+Proof Goblin requires Python 3.13 or later and is tested on CPython 3.13 through
 3.14. Its wheel is operating-system independent; continuous integration covers
 Linux plus representative macOS and Windows lanes.
 

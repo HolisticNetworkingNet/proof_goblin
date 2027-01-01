@@ -7,7 +7,7 @@ name = "proof-goblin"
 version = "0.1.0"
 description = "A configurable AI review engine built around reusable proof lenses."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
@@ -26,7 +26,6 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Topic :: Text Processing",
@@ -54,7 +53,7 @@ docs = [
     "docutils>=0.23.1",
     "furo>=2024.8.6",
     "myst-parser>=4.0",
-    "sphinx>=9.1.1",
+    "sphinx>=9.2.0",
 ]
 openai = [
     "openai>=2.0",

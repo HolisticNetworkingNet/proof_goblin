@@ -58,7 +58,7 @@ Ruff policy and remains a separate future design decision.
 GitHub Actions separates fast feedback from complete pull-request validation:
 
 - **Push checks** run on every push to every branch and execute `ruff check .`
-  plus `python -m pytest -q -W error` on Python 3.12. This catches routine
+  plus `python -m pytest -q -W error` on Python 3.13. This catches routine
   Python, behavioral, and deprecation errors quickly without duplicating the
   full platform and Python-version matrix on every intermediate commit.
 - **Pull request checks** run when a pull request is opened and whenever its
@@ -75,7 +75,7 @@ GitHub Actions separates fast feedback from complete pull-request validation:
   surface for known vulnerabilities.
 
 Ubuntu is the primary CI platform. The pull-request pytest matrix covers every
-supported CPython minor version from 3.12 through 3.14 on Ubuntu and adds a
+supported CPython minor version from 3.13 through 3.14 on Ubuntu and adds a
 representative Python 3.14 run on macOS. A Windows Python 3.14 lane is included
 as inexpensive compatibility coverage, but Windows is not currently a declared
 support requirement.
@@ -154,8 +154,8 @@ current with `main`. The following complete pull-request checks are required:
 - `Ruff lint and format`;
 - `Strict documentation build`;
 - `Dependency audit`;
-- `Tests (ubuntu-latest, Python 3.12)`;
-- `Tests (ubuntu-latest, Python 3.12)`;
+- `Tests (ubuntu-latest, Python 3.13)`;
+- `Tests (ubuntu-latest, Python 3.13)`;
 - `Tests (ubuntu-latest, Python 3.13)`;
 - `Tests (ubuntu-latest, Python 3.14)`;
 - `Tests (macos-latest, Python 3.14)`; and
@@ -166,7 +166,7 @@ verifies the installed `proof-goblin` command-line entry point.
 
 The fast `Ruff and pytest error checks` push job still runs on every branch but
 is not an additional required pull-request gate because its Ruff lint and
-Python 3.12 pytest coverage duplicate the complete checks. Unresolved review
+Python 3.13 pytest coverage duplicate the complete checks. Unresolved review
 conversations block merging. The current contributor model requires no
 approving review, no signed commits, and no linear history; merge commits remain
 the repository's normal merge method. The ruleset also blocks deletion and

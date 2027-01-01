@@ -12,7 +12,7 @@ Schema, Named Review, and Assembled Prompt, see {doc}`Core Concepts <concepts>`.
 
 You need:
 
-- Python 3.12 or later with Proof Goblin installed;
+- Python 3.13 or later with Proof Goblin installed;
 - a valid {doc}`configuration bundle <configuration>` in a `.pgcfg` file;
 - the identifier of a named review in that bundle; and
 - a text artifact to review.

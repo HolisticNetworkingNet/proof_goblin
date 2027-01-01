@@ -6,7 +6,7 @@ review configuration, execute a review through a provider, handle failures,
 persist a versioned result, and render that result without another provider
 request.
 
-Proof Goblin requires Python 3.12 or later and has no Django dependency. Until
+Proof Goblin requires Python 3.13 or later and has no Django dependency. Until
 the package is published, install it from a source checkout. Add the OpenAI
 dependency group when using the bundled provider:
 

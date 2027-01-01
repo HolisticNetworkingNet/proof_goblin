@@ -52,10 +52,10 @@
             "context": "Dependency audit"
           },
           {
-            "context": "Tests (ubuntu-latest, Python 3.12)"
+            "context": "Tests (ubuntu-latest, Python 3.13)"
           },
           {
-            "context": "Tests (ubuntu-latest, Python 3.12)"
+            "context": "Tests (ubuntu-latest, Python 3.13)"
           },
           {
             "context": "Tests (ubuntu-latest, Python 3.13)"

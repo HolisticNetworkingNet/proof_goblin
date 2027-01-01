@@ -7,7 +7,7 @@ from importlib.metadata import version as distribution_version
 
 project = "Proof Goblin"
 author = "We Build Reactions"
-copyright = "2025, We Build Reactions"
+copyright = "2025-2027, We Build Reactions"
 
 try:
     release = distribution_version("proof-goblin")

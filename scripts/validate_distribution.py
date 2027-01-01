@@ -78,7 +78,7 @@ def _validate_metadata(raw_metadata: bytes, artifact: Path) -> None:
         "Version": "0.1.0",
         "Author": "Thomas Belknap",
         "License-Expression": "MIT",
-        "Requires-Python": ">=3.11",
+        "Requires-Python": ">=3.12",
     }
     mismatches = {
         key: (metadata.get(key), value)
